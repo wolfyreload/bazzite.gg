@@ -68,7 +68,7 @@
         "state": "uploaded",
         "size": 1189397,
         "digest": "sha256:d8f2f82f049d1637cb26d4d0938274a3b1d2fb0d121a5f64a01f4b730daf9d57",
-        "download_count": 18,
+        "download_count": 21,
         "created_at": "2026-12-05T01:40:11Z",
         "updated_at": "2026-12-05T01:40:12Z",
         "browser_download_url": "https://github.com/ublue-os/bazzite/releases/download/45.20261205/packages.json"
@@ -104,7 +104,7 @@
         "state": "uploaded",
         "size": 96,
         "digest": "sha256:543d105292253b99bf48da7656453227945ae4c3b2115fc2d35163d603b1413e",
-        "download_count": 15,
+        "download_count": 16,
         "created_at": "2026-12-05T01:40:11Z",
         "updated_at": "2026-12-05T01:40:12Z",
         "browser_download_url": "https://github.com/ublue-os/bazzite/releases/download/45.20261205/packages.json.sig"
@@ -140,7 +140,7 @@
         "state": "uploaded",
         "size": 2959,
         "digest": "sha256:a12f1fe229af9295b006ed2c2f85195400a123318498c72787c1c3a35541042e",
-        "download_count": 14,
+        "download_count": 15,
         "created_at": "2026-12-05T01:40:11Z",
         "updated_at": "2026-12-05T01:40:12Z",
         "browser_download_url": "https://github.com/ublue-os/bazzite/releases/download/45.20261205/packages.json.sigstore.json"
@@ -219,7 +219,7 @@
         "state": "uploaded",
         "size": 1189630,
         "digest": "sha256:21c4aa4100a01a33391b9534f734426a7fd4c78e5f21f0e87bed24b693506c9c",
-        "download_count": 3,
+        "download_count": 4,
         "created_at": "2026-12-05T01:52:43Z",
         "updated_at": "2026-12-05T01:52:44Z",
         "browser_download_url": "https://github.com/ublue-os/bazzite/releases/download/unstable-45.20261205/packages.json"
@@ -255,7 +255,7 @@
         "state": "uploaded",
         "size": 96,
         "digest": "sha256:d3b60cf5c406fa28993ae6800194f72bfaa8d714f77f32d80a40ee93eaa6cfaa",
-        "download_count": 3,
+        "download_count": 4,
         "created_at": "2026-12-05T01:52:43Z",
         "updated_at": "2026-12-05T01:52:43Z",
         "browser_download_url": "https://github.com/ublue-os/bazzite/releases/download/unstable-45.20261205/packages.json.sig"
@@ -291,7 +291,7 @@
         "state": "uploaded",
         "size": 2912,
         "digest": "sha256:b0e6998e1bc491e86339bb5b86f12583b21f3f9f9c1016dd6fae83994596bf0a",
-        "download_count": 3,
+        "download_count": 4,
         "created_at": "2026-12-05T01:52:43Z",
         "updated_at": "2026-12-05T01:52:43Z",
         "browser_download_url": "https://github.com/ublue-os/bazzite/releases/download/unstable-45.20261205/packages.json.sigstore.json"
@@ -370,7 +370,7 @@
         "state": "uploaded",
         "size": 1189405,
         "digest": "sha256:15bbdc6e675070b2c87cd38c9bcdee9b8eb02eb9b0567302f0d8438ee38d5504",
-        "download_count": 4,
+        "download_count": 6,
         "created_at": "2026-12-05T01:04:48Z",
         "updated_at": "2026-12-05T01:04:48Z",
         "browser_download_url": "https://github.com/ublue-os/bazzite/releases/download/testing-45.20261205/packages.json"
@@ -406,7 +406,7 @@
         "state": "uploaded",
         "size": 96,
         "digest": "sha256:b57323000624d785b39aec16fce630e04f7121fd9bd648abc3c11015e37e5f01",
-        "download_count": 3,
+        "download_count": 4,
         "created_at": "2026-12-05T01:04:48Z",
         "updated_at": "2026-12-05T01:04:48Z",
         "browser_download_url": "https://github.com/ublue-os/bazzite/releases/download/testing-45.20261205/packages.json.sig"
@@ -442,7 +442,7 @@
         "state": "uploaded",
         "size": 3010,
         "digest": "sha256:beeaf139cd0109099ac7ae023cedf28265817b9e264da70f4264b888e351bacb",
-        "download_count": 3,
+        "download_count": 4,
         "created_at": "2026-12-05T01:04:48Z",
         "updated_at": "2026-12-05T01:04:48Z",
         "browser_download_url": "https://github.com/ublue-os/bazzite/releases/download/testing-45.20261205/packages.json.sigstore.json"
