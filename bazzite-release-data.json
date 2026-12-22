@@ -68,7 +68,7 @@
         "state": "uploaded",
         "size": 1082686,
         "digest": "sha256:e083a38d00c7813c9a77e1dfbcb28e11eb177a256e56ec763e478b1328cc7b1b",
-        "download_count": 7,
+        "download_count": 9,
         "created_at": "2026-12-21T09:56:42Z",
         "updated_at": "2026-12-21T09:56:43Z",
         "browser_download_url": "https://github.com/ublue-os/bazzite/releases/download/45.20261221/packages.json"
@@ -140,7 +140,7 @@
         "state": "uploaded",
         "size": 2862,
         "digest": "sha256:f908ee200a23a6a513289a4c7ae6b5382d7d4e091718b758277e5a0fa7f70a53",
-        "download_count": 3,
+        "download_count": 4,
         "created_at": "2026-12-21T09:56:42Z",
         "updated_at": "2026-12-21T09:56:42Z",
         "browser_download_url": "https://github.com/ublue-os/bazzite/releases/download/45.20261221/packages.json.sigstore.json"
@@ -151,14 +151,14 @@
     "body": "This is an automatically generated changelog for release `45.20261221`.\n\nFrom previous `stable` version `45.20261217` there have been the following changes. **One package per new version shown.**\n\n### Major packages\n| Name | Version |\n| --- | --- |\n| **Kernel** | 7.3.9-ogc1.1 |\n| **Kernel (Nvidia LTS)** | 6.18.68-ogc1.1 |\n| **Firmware** | 20261124-1 |\n| **Mesa** | 26.3.2-1 |\n| **Gamescope** | 3.17.0^1-1 ➡️ 3.17.2^1-1 |\n| **Gamescope Session** | 0~20261211git.c285a78-1 |\n| **MangoHUD** | 0.8.4-2 |\n| **InputPlumber** | 0.86.1-1 |\n| **OpenGamepadUI** | 0.46.1-8 |\n| **PowerStation** | 0.10.2-1 |\n| **SteamOS-Manager** | 0~20261031.git051c074-2 |\n| **sched_ext Schedulers** | 1.1.5-1 |\n| **UMU Launcher** | 1.4.4-2 |\n| **Bazaar** | 0.10.0-6 |\n| **Distrobox** | 1.8.2.6-1 |\n| **UUPD** | 1.5.10-1 |\n| **Gnome** | 51.2.1-2 |\n| **KDE** | 6.8.4-2 |\n| **Waydroid** | 1.6.3-2 |\n| **Waydroid (Nvidia)** | 0.1.2-3 |\n| **Nvidia Open** | 620.85.02-1 |\n| **Nvidia LTS** | 580.196.11-1 |\n\n### Commits\n| Hash | Subject | Author |\n| --- | --- | --- |\n| **[7f9bea0](https://github.com/ublue-os/bazzite/commit/7f9bea07279444adb1d084a949a4a88a8711dbc2)** | chore(deps): update ghcr.io/ublue-os/brew:latest docker digest to f125ff4 (#6637) | ubot-7274[bot] |\n| **[504b9fe](https://github.com/ublue-os/bazzite/commit/504b9fe93af4f4001297078ac80ed3e3f99c9290)** | chore: Fix build issue with presets package | Kyle Gospodnetich |\n| **[6e0538a](https://github.com/ublue-os/bazzite/commit/6e0538a3ad5307f1311a1905e73982e0bde96051)** | chore(deps): update softprops/action-gh-release digest to b8fc24e (#6636) | ubot-7274[bot] |\n| **[2d4476b](https://github.com/ublue-os/bazzite/commit/2d4476b658bc1b63a01c64b86508363e4167f7bb)** | fix: Disable game controller settings in KDE to fix steam controllers, replaces #6634 | Kyle Gospodnetich |\n| **[5519796](https://github.com/ublue-os/bazzite/commit/551979674d60d44fa5803ff0b495e9d5d3845443)** | feat: add `sysin` alias printing a paste-ready system report (bazzite version/tags + hardware) (#6628) | Zach Bach |\n| **[3e83003](https://github.com/ublue-os/bazzite/commit/3e830035d8421223f08fd3e51cdadddce142f5c4)** | chore: Remove no longer needed ucm2 fix | Kyle Gospodnetich |\n| **[90e2611](https://github.com/ublue-os/bazzite/commit/90e2611e76215e414593646712c655e1b0fe5392)** | chore: Remove post_install_files folder and handle entirely through just | Kyle Gospodnetich |\n| **[9d4efae](https://github.com/ublue-os/bazzite/commit/9d4efae10378b30238f71acc8aae982f342aed79)** | chore: Move translated readme folders into the repo_content folder for a cleaner root | Kyle Gospodnetich |\n| **[d784bf7](https://github.com/ublue-os/bazzite/commit/d784bf736381b4c22f46eea0c0b55d0937f3cdfa)** | fix(installer): more lenient bitlocker check (#6601) | Zeglius |\n| **[9b5b07d](https://github.com/ublue-os/bazzite/commit/9b5b07da22402c957acf856a7c6cdb157141351b)** | chore(deps): update oras-project/setup-oras action to v2.0.5 (#6625) | ubot-7274[bot] |\n\n### All Images\n| | Name | Previous | New |\n| --- | --- | --- | --- |\n| ✨ | jasper-libs | | 4.2.8-3 |\n| 🔄 | ImageMagick | 7.1.2.36-1 | 7.1.2.38-2 |\n| 🔄 | NetworkManager | 1.58.1-3 | 1.58.1-4 |\n| 🔄 | antiword | 0.37-45 | 0.38.2-2 |\n| 🔄 | bazzite-updater | 1.4.2-1 | 1.5.1-1 |\n| 🔄 | cosign | 3.1.6-1 | 3.1.7-1 |\n| 🔄 | cups | 2.4.21-2 | 2.4.21-3 |\n| 🔄 | davs2-libs | 1.7-2.20220903gitb41cf11 | 1.7^20220903gitb41cf11-7 |\n| 🔄 | device-mapper-persistent-data | 1.3.4-1 | 1.3.5-1 |\n| 🔄 | dnf5 | 5.4.9.0-1 | 5.4.10.0-1 |\n| 🔄 | enchant2 | 2.8.21-1 | 2.8.22-1 |\n| 🔄 | grub2-common | 2.12-83 | 2.12-84 |\n| 🔄 | gstreamer1 | 1.28.9-1 | 1.28.10-1 |\n| 🔄 | gstreamer1-plugins-good | 1.28.9-2 | 1.28.10-2 |\n| 🔄 | gutenprint | 5.3.5-9 | 5.3.5-10 |\n| 🔄 | intel-igc | 2.42.14-1 | 2.43.10-1 |\n| 🔄 | intel-opencl | 26.40.40196.15-4 | 26.44.40734.11-2 |\n| 🔄 | javascriptcoregtk4.1 | 2.54.3-2 | 2.54.5-1 |\n| 🔄 | kvazaar-libs | 2.3.2-3 | 2.3.2-1 |\n| 🔄 | libinput | 1.32.0-1 | 1.33.1-1 |\n| 🔄 | libldb | 4.25.2-2 | 4.25.3-1 |\n| 🔄 | libsoup3 | 3.8.1-1 | 3.8.2-2 |\n| 🔄 | liburing | 2.13-3 | 2.15-1 |\n| 🔄 | libxavs | 0.1.55^20110821svnr55-2 | 0.1.55~20110821svnr55-3 |\n| 🔄 | llvm-filesystem | 23.1.6-1 | 23.1.8-2 |\n| 🔄 | perl-File-Path | 2.18-527 | 2.23-1 |\n| 🔄 | perl-libnet | 3.17-1 | 3.18-1 |\n| 🔄 | publicsuffix-list-dafsa | 20260624-2 | 20261213-1 |\n| 🔄 | python3-linux-procfs | 0.7.4-5 | 0.7.4-6 |\n| 🔄 | python3-protobuf | 7.37.0-1 | 7.37.1-1 |\n| 🔄 | python3-xapps-overrides | 3.4.3-1 | 3.4.5-1 |\n| 🔄 | re2 | 20251105-19 | 20261208-1 |\n| 🔄 | sdl2-compat | 2.32.74-1 | 2.32.76-1 |\n| 🔄 | selinux-policy | 45.28-1 | 45.33-1 |\n| 🔄 | shadow-utils | 4.20.0-2 | 4.20.5-1 |\n| 🔄 | spirv-llvm-translator22 | 22.1.6-1 | 22.1.8-1 |\n| 🔄 | splix | 2.0.1-8 | 2.0.1-10 |\n| 🔄 | sudo | 1.9.17-18.p2 | 1.9.17-19.p2 |\n| 🔄 | upower | 1.91.5-1 | 1.91.6-1 |\n| 🔄 | which | 2.25-2 | 2.26-1 |\n| 🔄 | xavs2-libs | 1.4-1.20190422giteae1e8b | 1.4-2 |\n| 🔄 | xdg-desktop-portal | 1.22.1-2 | 1.22.2-1 |\n\n### Deck Images\n| | Name | Previous | New |\n| --- | --- | --- | --- |\n| 🔄 | cardwire | 0.12.3-4 | 0.12.4-1 |\n| 🔄 | jxrlib | 1.4.7-2 | 1.4.9-1 |\n\n### KDE Images\n| | Name | Previous | New |\n| --- | --- | --- | --- |\n| 🔄 | jxrlib | 1.4.7-2 | 1.4.9-1 |\n| 🔄 | libnetapi | 4.25.2-2 | 4.25.3-1 |\n| 🔄 | mariadb-connector-c | 3.4.11-1 | 3.4.12-1 |\n| 🔄 | perl-TimeDate | 2.36-1 | 2.38-1 |\n| 🔄 | qt6-qtpdf | 6.140.0-2 | 6.140.1-1 |\n\n### Gnome Images\n| | Name | Previous | New |\n| --- | --- | --- | --- |\n| 🔄 | dnf5daemon-server | 5.4.9.0-1 | 5.4.10.0-1 |\n| 🔄 | gnome-remote-desktop | 51.0-2 | 51.1-1 |\n| 🔄 | gst-editing-services | 1.28.9-1 | 1.28.10-1 |\n| 🔄 | gstreamer1-plugins-good-qt | 1.28.9-2 | 1.28.10-2 |\n| 🔄 | httpd | 2.4.71-1 | 2.4.72-3 |\n| 🔄 | vte-profile | 0.84.1-1 | 0.84.3-1 |\n\n### Nvidia Images\n| | Name | Previous | New |\n| --- | --- | --- | --- |\n| 🔄 | egl-gbm | 1.1.4-3 | 1.1.4-4 |\n| 🔄 | libva-nvidia-driver | 0.0.18-1 | 0.0.19-1 |\n\n### DX Images\n| | Name | Previous | New |\n| --- | --- | --- | --- |\n| 🔄 | cardwire | 0.12.3-4 | 0.12.4-1 |\n| 🔄 | code | 1.151.0-1797318065.el8 | 1.151.1-1797643298.el8 |\n| 🔄 | librados2 | 21.2.0-1 | 21.2.0-3 |\n| 🔄 | vte-profile | 0.84.1-1 | 0.84.3-1 |\n\n\n\n### How to rebase\nFor current users, type the following to rebase to this version:\n```bash\n# For this branch (if latest):\nbazzite-rollback-helper rebase stable\n# For this specific image:\nbazzite-rollback-helper rebase 45.20261221\n```\n",
     "reactions": {
       "url": "https://api.github.com/repos/ublue-os/bazzite/releases/490997729/reactions",
-      "total_count": 1,
+      "total_count": 3,
       "+1": 0,
       "-1": 0,
       "laugh": 0,
       "hooray": 1,
       "confused": 0,
-      "heart": 0,
-      "rocket": 0,
+      "heart": 1,
+      "rocket": 1,
       "eyes": 0
     }
   },
@@ -382,7 +382,7 @@
         "state": "uploaded",
         "size": 1082189,
         "digest": "sha256:1ce3cf38d7cdd2324bc611adf00ebc4a33c68da65151d98004313531654e3a2a",
-        "download_count": 4,
+        "download_count": 5,
         "created_at": "2026-12-18T15:35:02Z",
         "updated_at": "2026-12-18T15:35:03Z",
         "browser_download_url": "https://github.com/ublue-os/bazzite/releases/download/testing-45.20261218.2/packages.json"
@@ -418,7 +418,7 @@
         "state": "uploaded",
         "size": 96,
         "digest": "sha256:cf7d67e4f9318f6df165d3afbe276eee8932ed90f6cceead7bb29990d5ecd4b3",
-        "download_count": 3,
+        "download_count": 4,
         "created_at": "2026-12-18T15:35:02Z",
         "updated_at": "2026-12-18T15:35:03Z",
         "browser_download_url": "https://github.com/ublue-os/bazzite/releases/download/testing-45.20261218.2/packages.json.sig"
@@ -454,7 +454,7 @@
         "state": "uploaded",
         "size": 2819,
         "digest": "sha256:ed88e68ddbb7707c30f67064d1eb00843aa7b0a840dc6dbd205eb8cc83f76283",
-        "download_count": 3,
+        "download_count": 4,
         "created_at": "2026-12-18T15:35:02Z",
         "updated_at": "2026-12-18T15:35:03Z",
         "browser_download_url": "https://github.com/ublue-os/bazzite/releases/download/testing-45.20261218.2/packages.json.sigstore.json"
